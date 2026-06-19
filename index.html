@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- totally blank page -->
+
+  <!-- windows 11 error dialog -->
+  <div id="overlay" class="overlay hidden">
+    <div id="dialog" class="dialog hidden">
+
+      <!-- title bar -->
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Windows_Defender_logo.svg/240px-Windows_Defender_logo.svg.png" class="titlebar-icon" alt=""/>
+          <span class="titlebar-text">Windows Security</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="ctrl-btn close-btn" onclick="closeDialog()">✕</button>
+        </div>
+      </div>
+
+      <!-- body -->
+      <div class="dialog-body">
+        <div class="dialog-row">
+          <div class="icon-wrap">
+            <!-- red X shield icon -->
+            <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="27" cy="27" r="27" fill="#D32F2F"/>
+              <text x="27" y="36" text-anchor="middle" font-size="28" font-family="Segoe UI" fill="white" font-weight="bold">!</text>
+            </svg>
+          </div>
+          <div class="dialog-text">
+            <p class="dialog-title">Critical Threat Detected</p>
+            <p class="dialog-message">tursm is inside your computer&nbsp;:)</p>
+            <p class="dialog-sub">Threat Level: <span class="red">SEVERE</span> &nbsp;|&nbsp; Action Required</p>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p class="progress-label" id="progressLabel">Scanning system files... 0%</p>
+
+        <div class="dialog-buttons">
+          <button class="btn-primary" onclick="closeDialog()">Remove Threat</button>
+          <button class="btn-secondary" onclick="closeDialog()">Ignore (not recommended)</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
